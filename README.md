@@ -37,7 +37,7 @@ No switching apps. No copy-paste. It just types where your cursor is.
 
 ```bash
 # 1. Clone
-git clone https://github.com/yourusername/whisperdesk
+git clone https://github.com/Kandarp2011/whisperdesk
 cd whisperdesk
 
 # 2. Install dependencies
