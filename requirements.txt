@@ -1,0 +1,19 @@
+# WhisperDesk Requirements
+# Install with: pip install -r requirements.txt
+
+# Core transcription
+faster-whisper>=1.0.0
+
+# Audio capture
+sounddevice>=0.4.6
+numpy>=1.24.0
+
+# System-wide typing + hotkeys
+keyboard>=0.13.5
+pyperclip>=1.8.2
+
+# HTTP (for AI cleaning via NVIDIA NIM)
+requests>=2.31.0
+
+# GUI - tkinter is built into Python (no install needed)
+# If missing on Linux: sudo apt install python3-tk
